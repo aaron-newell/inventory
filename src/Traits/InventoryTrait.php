@@ -254,7 +254,7 @@ trait InventoryTrait
      * @throws StockAlreadyExistsException
      *
      */
-    public function newStockOnLocation(Model $location, int $group_no = null)
+    public function newStockOnLocation(Model $location, ?int $group_no = null)
     {
         try {
             /*
